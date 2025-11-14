@@ -1,0 +1,160 @@
+/* ========== GLOBAL ========== */
+body {
+    font-family: Arial, sans-serif;
+    background: #fdeef4;      /* Same as your Home Page */
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* ========== LOGIN PAGE ========== */
+.login-box {
+    width: 350px;
+    margin: 120px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+}
+
+/* FULL-WIDTH Login Inputs */
+.login-box input {
+    width: 92%;               /* Full width inside card */
+    padding: 12px;
+    margin: 12px auto;
+    display: block;
+    border-radius: 8px;
+    border: 1px solid #bfbfbf;
+    background: #eef2ff;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+button {
+    padding: 10px 20px;
+    margin-top: 14px;
+    background: #d16ba5;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+button:hover {
+    background: #b94e8c;
+}
+
+#errorMsg {
+    color: red;
+    margin-top: 5px;
+}
+
+/* ========== DASHBOARD ========== */
+.dash-title {
+    margin-top: 25px;
+    font-size: 28px;
+    color: #b22793;   /* Pinkish-purple heading */
+    font-weight: bold;
+}
+
+/* Add Button */
+.add-btn-container {
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* Solid Pink Add Button (No Gradient) */
+.add-btn {
+    background: #d16ba5;      /* Solid pink color */
+    color: white;
+    padding: 10px 22px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+.add-btn:hover {
+    background: #b94e8c;      /* Slightly darker on hover */
+    transform: scale(1.05);
+}
+
+
+/* Add Event Box */
+.add-box {
+    width: 380px;
+    margin: 20px auto;
+    background: white;
+    padding: 22px;
+    border-radius: 14px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+}
+
+/* Full-width input boxes (Add Event Form) */
+.add-box input {
+    width: 92%;
+    padding: 12px;
+    margin: 10px auto;
+    display: block;
+    border-radius: 8px;
+    border: 1px solid #bbb;
+    font-size: 15px;
+    background: #fff;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Event List */
+.dashboard {
+    width: 80%;
+    margin: 20px auto;
+}
+
+/* Event Card */
+.event-row {
+    background: white;
+    padding: 18px;
+    margin: 18px 0;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    text-align: left;
+    
+}
+
+.event-row strong {
+    font-size: 20px;
+    color: #a91b81;
+}
+
+.event-row p {
+    font-size: 15px;
+    color: #444;
+}
+
+/* Buttons inside event card */
+.btn {
+    padding: 7px 14px;   /* Small buttons */
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    color: white;
+    font-size: 13px;
+    margin-right: 8px;
+}
+
+.update-btn {
+    background: #58c965;
+}
+.update-btn:hover {
+    background: #3ea94c;
+}
+
+.delete-btn {
+    background: #e44b4b;
+}
+.delete-btn:hover {
+    background: #c53636;
+}

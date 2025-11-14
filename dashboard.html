@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<h2 class="dash-title">Admin Dashboard</h2>
+
+<!-- Add new event button -->
+<div class="add-btn-container">
+    <button class="add-btn" onclick="showAddForm()">+ Add New Event</button>
+</div>
+
+<!-- Add Event Form -->
+<div id="addForm" class="add-box hidden">
+    <h3>Add New Event</h3>
+
+    <input type="text" id="newEventName" placeholder="Event Name">
+    <input type="text" id="newEventDate" placeholder="Event Date (DD MMM YYYY)">
+    <input type="text" id="newEventDesc" placeholder="Short Description">
+
+    <button onclick="addEvent()">Add Event</button>
+</div>
+
+<!-- Event list -->
+<div class="dashboard" id="eventList"></div>
+
+<script src="admin.js"></script>
+<script>
+    loadEvents();
+</script>
+
+</body>
+</html>
